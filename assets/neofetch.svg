@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="Amós Santos — neofetch">
+<style>
+  .m { font-family: 'JetBrains Mono','Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace; }
+  .cur { animation: blink 1.1s steps(1) infinite; }
+  @keyframes in   { from { opacity:0; transform: translateY(3px) } to { opacity:1; transform:none } }
+  @keyframes blink{ 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+</style>
+
+<rect x="1" y="1" width="998" height="438" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 13a12 12 0 0 1 12-12H987a12 12 0 0 1 12 12V38H1Z" fill="#161b22"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+<text class="m" x="500" y="25" text-anchor="middle" font-size="12.5" fill="#8b949e">amospk2@jequie: ~/profile — neofetch</text>
+
+<!-- linha de comando -->
+<g class="m r" style="animation-delay:.05s">
+  <text x="30" y="72" font-size="13.5" fill="#3fb950">amospk2</text>
+  <text x="94" y="72" font-size="13.5" fill="#8b949e">@</text>
+  <text x="106" y="72" font-size="13.5" fill="#58a6ff">jequie</text>
+  <text x="163" y="72" font-size="13.5" fill="#8b949e">:~$</text>
+  <text x="196" y="72" font-size="13.5" fill="#c9d1d9">neofetch</text>
+</g>
+<line x1="30" y1="92" x2="970" y2="92" stroke="#21262d"/>
+
+<!-- logo: gato -->
+<g class="m r" style="animation-delay:.12s" font-size="19" fill="#58a6ff" xml:space="preserve">
+  <text x="86" y="150">/\_/\</text>
+  <text x="66" y="176">( <tspan fill="#3fb950">o.o</tspan> )</text>
+  <text x="86" y="202">&gt; ^ &lt;</text>
+  <text x="66" y="228">/|   |\</text>
+  <text x="62" y="254">(_|   |_)</text>
+  <text x="86" y="280">|   |</text>
+  <text x="80" y="306">_|   |_</text>
+</g>
+<g class="m r" style="animation-delay:.3s" font-size="11.5" fill="#8b949e" text-anchor="middle">
+  <text x="129" y="344">café · código · servidor</text>
+</g>
+
+<!-- coluna de informações -->
+<g class="m" font-size="13.5" xml:space="preserve">
+  <g>
+    <text x="392" y="150" fill="#3fb950" font-weight="700">amospk2</text><text x="470" y="150" fill="#8b949e">@</text><text x="482" y="150" fill="#58a6ff" font-weight="700">jequie</text>
+    <text x="392" y="168" fill="#21262d">──────────────────────────────────────────────</text>
+  </g>
+  <g>
+    <text x="392" y="192" fill="#58a6ff">Role</text>     <text x="500" y="192" fill="#c9d1d9">Fullstack Engineer · DevOps</text>
+    <text x="392" y="214" fill="#58a6ff">Langs</text>    <text x="500" y="214" fill="#c9d1d9">Python · PHP · Go · Kotlin</text>
+    <text x="392" y="236" fill="#58a6ff">Front</text>    <text x="500" y="236" fill="#c9d1d9">Vue/Nuxt · Flutter · Compose</text>
+    <text x="392" y="258" fill="#58a6ff">Cloud</text>    <text x="500" y="258" fill="#c9d1d9">AWS EC2 · S3 · Lambda · DynamoDB</text>
+    <text x="392" y="280" fill="#58a6ff">Infra</text>    <text x="500" y="280" fill="#c9d1d9">Docker Swarm · Nginx · Cloudflare</text>
+    <text x="392" y="302" fill="#58a6ff">CI/CD</text>    <text x="500" y="302" fill="#c9d1d9">GitLab Self-Managed · pipelines</text>
+  </g>
+  <g>
+    <text x="392" y="324" fill="#58a6ff">Data</text>     <text x="500" y="324" fill="#c9d1d9">PostgreSQL · Redis · Airflow (ELT)</text>
+    <text x="392" y="346" fill="#58a6ff">Tests</text>    <text x="500" y="346" fill="#c9d1d9">Pytest · Jest</text>
+    <text x="392" y="368" fill="#58a6ff">Based</text>    <text x="500" y="368" fill="#c9d1d9">Jequié, Bahia · Brasil</text>
+    <text x="392" y="390" fill="#58a6ff">Mail</text>     <text x="500" y="390" fill="#c9d1d9">amosdres@gmail.com</text>
+  </g>
+</g>
+
+<!-- ponteiro final -->
+<g class="m r" style="animation-delay:.34s">
+  <text x="30" y="420" font-size="13" fill="#3fb950">➜</text>
+  <text x="52" y="420" font-size="13" fill="#58a6ff">~/profile</text>
+  <text x="140" y="420" font-size="13" fill="#8b949e">·</text>
+  <text x="156" y="420" font-size="13" fill="#3fb950">DevOps Engineer</text>
+  <text x="272" y="420" font-size="13" fill="#8b949e">·</text>
+  <text x="288" y="420" font-size="13" fill="#c9d1d9">Fullstack</text>
+  <text class="cur" x="374" y="420" font-size="13" fill="#c9d1d9">▊</text>
+</g>
+</svg>
